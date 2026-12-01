@@ -1,5 +1,6 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
+#include<math.h>
 //#include <errno.h>
 //#include <limits.h>
 //#include <string.h>
@@ -312,51 +313,107 @@
 // 	return 0;
 // }
 
-int main()
+// int main()
+// {
+//    //so next we will talk about the bitwise AND'&,the bitwiseOR'|',the bitwise XOR'^'and the bitwiseNOT'~'
+//    //first,let's talk about the bitwise AND'&'
+//    int a=-5;
+//    // 10000000000000000000000000000101 the true formof -5
+//    // 11111111111111111111111111111010 the inverse form of -5
+//    // 11111111111111111111111111111011 the complement form of -5
+//    int b=10;
+//    // 00000000000000000000000000001010 the complement form of 10
+//    int c=a&b;
+//     // 11111111111111111111111111111011 the complement form of -5
+// 	// 00000000000000000000000000001010 the complement form of 10
+// 	// 00000000000000000000000000001010 the result of a&b  the ture form 
+//    printf("%d\n",c);
+//    // therefore,it's not difficult to see that the operation logic of bitwiseAND is:if there
+//    // is a a0,the result is 0;only when both are 1, the result is 1
+
+//    //next,let's talk about the bitwise OR'|'
+//    int d=a|b;
+//     // 11111111111111111111111111111011 the complement form of -5
+// 	// 00000000000000000000000000001010 the complement form of 10
+// 	// 11111111111111111111111111111010 the result of a|b  the ocmplement form
+// 	// 10000000000000000000000000000101 the result of a|b  the true form
+//    printf("%d\n",d);
+//    // therefore,it's not difficult to see that the operation logic of bitwise OR is:if there
+//    // is a 1, the result is 1;only when both are 0, the result is 0
+
+//    //next,let's talk about the bitwise XOR'^'
+//    int e=a^b;
+// 	// 11111111111111111111111111111011 the complement form of -5
+// 	// 00000000000000000000000000001010 the complement form of 10
+// 	// 11111111111111111111111111110001 the result of a^b  the complement form
+// 	// 10000000000000000000000000001111 the result of a^b  the true form
+//    printf("%d\n",e);
+//    // therefore,it's not difficult to see that the operation logic of bitwise XOR is:
+//    // if the two bits are the same, the result is 0;if the two bits are different, the result is 1
+
+//    //finallly,let's talk about the bitwise NOT'~'
+//    int f=~a;
+// 	// 11111111111111111111111111111011 the complement form of -5
+// 	// 00000000000000000000000000000100 the result of ~a  the complement form
+// 	// 00000000000000000000000000000100 the result of ~a  the true form
+//    printf("%d\n",f);
+//    // therefore,it's not difficult to see that the operation logic of bitwise NOT is:
+//    // if the bit is 0, the result is 1;if the bit is 1, the result is 0
+// 	return 0;
+// }
+
+
+// int main()
+// {
+//  int m, n;
+//     if (scanf("%d%d", &m, &n) != 2) return 1;
+
+//     int count = 0;
+//     for (int i = m; i <= n; ++i) {
+//         int x = i;
+//         while (x != 0) {
+//             if (x % 10 == 4 || x % 100 == 62) {
+//                 ++count;
+//                 break;
+//             }
+//             x /= 10;
+//         }
+//     }
+//     printf("%d\n", n - m + 1 - count);
+//     return 0;
+// }
+
+// int main(void)
+// {
+//     double e;
+//     if (scanf("%lf", &e) != 1 || !(e >= 0.000001)) return 1;
+
+//     int n = 1;
+//     double term = 2.0, pi = 2.0, previous;
+//     do {
+//         previous = pi;
+//         term *= (double)n / (2 * n + 1);
+//         pi += term;
+//         ++n;
+//     } while (fabs(pi - previous) >= e);
+
+//     printf("%d %.7f\n", n, pi);
+//     return 0;
+// }
+
+
+
+int main(void)
 {
-   //so next we will talk about the bitwise AND'&,the bitwiseOR'|',the bitwise XOR'^'and the bitwiseNOT'~'
-   //first,let's talk about the bitwise AND'&'
-   int a=-5;
-   // 10000000000000000000000000000101 the true formof -5
-   // 11111111111111111111111111111010 the inverse form of -5
-   // 11111111111111111111111111111011 the complement form of -5
-   int b=10;
-   // 00000000000000000000000000001010 the complement form of 10
-   int c=a&b;
-    // 11111111111111111111111111111011 the complement form of -5
-	// 00000000000000000000000000001010 the complement form of 10
-	// 00000000000000000000000000001010 the result of a&b  the ture form 
-   printf("%d\n",c);
-   // therefore,it's not difficult to see that the operation logic of bitwiseAND is:if there
-   // is a a0,the result is 0;only when both are 1, the result is 1
+    int n;
+    if (scanf("%d", &n) != 1 || n < 1 || n > 26) return 1;
 
-   //next,let's talk about the bitwise OR'|'
-   int d=a|b;
-    // 11111111111111111111111111111011 the complement form of -5
-	// 00000000000000000000000000001010 the complement form of 10
-	// 11111111111111111111111111111010 the result of a|b  the ocmplement form
-	// 10000000000000000000000000000101 the result of a|b  the true form
-   printf("%d\n",d);
-   // therefore,it's not difficult to see that the operation logic of bitwise OR is:if there
-   // is a 1, the result is 1;only when both are 0, the result is 0
-
-   //next,let's talk about the bitwise XOR'^'
-   int e=a^b;
-	// 11111111111111111111111111111011 the complement form of -5
-	// 00000000000000000000000000001010 the complement form of 10
-	// 11111111111111111111111111110001 the result of a^b  the complement form
-	// 10000000000000000000000000001111 the result of a^b  the true form
-   printf("%d\n",e);
-   // therefore,it's not difficult to see that the operation logic of bitwise XOR is:
-   // if the two bits are the same, the result is 0;if the two bits are different, the result is 1
-
-   //finallly,let's talk about the bitwise NOT'~'
-   int f=~a;
-	// 11111111111111111111111111111011 the complement form of -5
-	// 00000000000000000000000000000100 the result of ~a  the complement form
-	// 00000000000000000000000000000100 the result of ~a  the true form
-   printf("%d\n",f);
-   // therefore,it's not difficult to see that the operation logic of bitwise NOT is:
-   // if the bit is 0, the result is 1;if the bit is 1, the result is 0
-	return 0;
+    for (int row = 1; row <= 2 * n - 1; ++row) {
+        int level = row <= n ? row : 2 * n - row;
+        for (int i = 0; i < n - level; ++i) putchar(' ');
+        for (int i = 0; i < level; ++i) putchar('A' + i);
+        for (int i = level - 2; i >= 0; --i) putchar('A' + i);
+        putchar('\n');
+    }
+    return 0;
 }
