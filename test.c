@@ -403,17 +403,59 @@
 
 
 
-int main(void)
-{
-    int n;
-    if (scanf("%d", &n) != 1 || n < 1 || n > 26) return 1;
+// int main(void)
+// {
+//     int n;
+//     if (scanf("%d", &n) != 1 || n < 1 || n > 26) return 1;
 
-    for (int row = 1; row <= 2 * n - 1; ++row) {
-        int level = row <= n ? row : 2 * n - row;
-        for (int i = 0; i < n - level; ++i) putchar(' ');
-        for (int i = 0; i < level; ++i) putchar('A' + i);
-        for (int i = level - 2; i >= 0; --i) putchar('A' + i);
-        putchar('\n');
-    }
-    return 0;
-}
+//     for (int row = 1; row <= 2 * n - 1; ++row) {
+//         int level = row <= n ? row : 2 * n - row;
+//         for (int i = 0; i < n - level; ++i) putchar(' ');
+//         for (int i = 0; i < level; ++i) putchar('A' + i);
+//         for (int i = level - 2; i >= 0; --i) putchar('A' + i);
+//         putchar('\n');
+//     }
+//     return 0;
+// }
+
+// 这是关于计算一个整数的二进制表示中1的个数的代码
+// int main()
+// {
+//    int n=0;
+//    scanf("%d",&n);
+//    int count=0;
+//     while(n!=0)
+//     {
+//      n=n&(n-1);这算法原理是每次将最右边的1去掉
+
+//     count++;
+//     }
+
+// 下面介绍另一种方法
+// for(int i=0;i<32;i++)
+// {
+//     if(((n>>i)&1)==1)
+//     {
+//         count++;
+//     }
+    
+// }
+//    printf("%d\n", count);
+//     return 0;
+// }
+
+// 这是关于数字第几位进行0与1的变换，这里以13为例
+// 这里就是将13的第5位进行0，1，0的变换
+// int main()
+// {
+//    int n=13;
+//    int k=16;
+//    n=n|k;
+//    printf("%d\n",n);
+//    这个结果为29
+//    k=~k;
+//    n=n&k;
+//    printf("%d\n",n);
+//    这里重新变为13
+//     return 0;
+// }
