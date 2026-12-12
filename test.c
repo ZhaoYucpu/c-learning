@@ -459,3 +459,14 @@
 //    这里重新变为13
 //     return 0;
 // }
+
+#define NDEBUG
+#include<assert.h>
+int main()
+{
+    int a=10;
+    int *p=&a;
+    assert(p != NULL);
+    printf("%d",*p);
+    return 0;
+}
