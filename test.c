@@ -460,13 +460,77 @@
 //     return 0;
 // }
 
-#define NDEBUG
-#include<assert.h>
+// 这是关于计算一个整数的二进制表示中1的个数的代码
+// int main()
+// {
+//    int n=0;
+//    scanf("%d",&n);
+//    int count=0;
+//     while(n!=0)
+//     {
+//      n=n&(n-1);这算法原理是每次将最右边的1去掉
+
+//     count++;
+//     }
+
+// 下面介绍另一种方法
+// for(int i=0;i<32;i++)
+// {
+//     if(((n>>i)&1)==1)
+//     {
+//         count++;
+//     }
+    
+// }
+//    printf("%d\n", count);
+//     return 0;
+// }
+
+// 这是关于数字第几位进行0与1的变换，这里以13为例
+// 这里就是将13的第5位进行0，1，0的变换
+// int main()
+// {
+//    int n=13;
+//    int k=16;
+//    n=n|k;
+//    printf("%d\n",n);
+//    这个结果为29
+//    k=~k;
+//    n=n&k;
+//    printf("%d\n",n);
+//    这里重新变为13
+//     return 0;
+// }
+
+// #define NDEBUG
+ #include<assert.h>
+// int main()
+// {
+//     int a=10;
+//     int *p=&a;
+//     assert(p != NULL);
+//     printf("%d",*p);
+//     return 0;
+// }
+
+void test(int *p,int n)
+{
+    int i=0;
+    for(i=0;i<10;i++)
+    {
+        printf("%d ",*(p+i));
+        printf("%d ",p[i]);//这里可以看出，在C语言中p[i]与*(p+i)完全等价
+    }
+}
+
 int main()
 {
-    int a=10;
-    int *p=&a;
-    assert(p != NULL);
-    printf("%d",*p);
+ int arr[10]={0};
+    for(int i=0;i<10;i++)
+    {
+        *(arr+i)=i+1;//等价于arr[i]=i+1
+    }
+
+    test(arr,10);
     return 0;
 }
