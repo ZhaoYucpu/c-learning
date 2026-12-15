@@ -513,24 +513,47 @@
 //     return 0;
 // }
 
-void test(int *p,int n)
-{
-    int i=0;
-    for(i=0;i<10;i++)
-    {
-        printf("%d ",*(p+i));
-        printf("%d ",p[i]);//这里可以看出，在C语言中p[i]与*(p+i)完全等价
-    }
-}
+// void test(int *p,int n)
+// {
+//     int i=0;
+//     for(i=0;i<10;i++)
+//     {
+//         printf("%d ",*(p+i));
+//         printf("%d ",p[i]);//这里可以看出，在C语言中p[i]与*(p+i)完全等价
+//     }
+// }
 
-int main()
-{
- int arr[10]={0};
-    for(int i=0;i<10;i++)
-    {
-        *(arr+i)=i+1;//等价于arr[i]=i+1
-    }
+// int main()
+// {
+//  int arr[10]={0};
+//     for(int i=0;i<10;i++)
+//     {
+//         *(arr+i)=i+1;//等价于arr[i]=i+1
+//     }
 
-    test(arr,10);
-    return 0;
-}
+//     test(arr,10);
+//     return 0;
+// }
+
+// int main()
+// {
+//    int arr1[]={1,2,3,4,5};
+//    int arr2[]={2,3,4,5,6};
+//    int arr3[]={3,4,5,6,7};
+//    int *arr[3]={arr1,arr2,arr3};
+//    for(int i=0;i<3;i++)
+//    {
+//     int j=0;
+//     int *p=arr[i];
+//     for(j=0;j<5;j++)
+//     {
+//        printf("%d ",arr[i][j]);   从这里可以看出[]与*的作用一样，均是通过指针去找对应的值
+//        printf("%d ",*(p+j));
+//        printf("%d ",p[j]);
+//     }
+//     printf("\n");
+//    }
+//     return 0;
+// }
+
+
