@@ -573,3 +573,21 @@
 //    print(arr,3);
 //     return 0;
 // }
+
+int Add(int x,int y)
+{
+    printf("%d",x+y);
+}
+int main()
+{
+    int a=0,b=0;
+    scanf("%d%d",&a,&b);
+    
+     int (*p)(int,int)=&Add;
+
+     p(a,b);
+     Add(a,b);
+     (*p)(a,b);
+
+
+}
