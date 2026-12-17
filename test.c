@@ -556,4 +556,20 @@
 //     return 0;
 // }
 
-
+// void print(int (*p)[3],int n)
+// {
+//     for(int i=0;i<2;i++)
+//     {
+//         for(int j=0;j<n;j++)
+//         {
+//             printf("%d",*((*p+i)+j));
+//         }
+//         printf("\n");
+//     }
+// }
+// int main()
+// {
+//    int arr[2][3]={0};
+//    print(arr,3);
+//     return 0;
+// }
