@@ -1,6 +1,7 @@
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 #include<math.h>
+#include<stdlib.h>
 
 
  //结构体变量的定义
@@ -24,3 +25,22 @@
       
 //     return 0;
 // }
+
+
+ typedef struct STU
+ {
+    char name[50];
+    int age;
+ }pf;
+ int compare_age(const void* p1,const void* p2)
+ {
+    return (((pf*)p1)->age)-(((pf*)p2)->age);//注意->优先级大于强制类型转换
+ }
+int main()
+{
+    pf arr1[]={{"zhang san",16},{"li si",12},{"zhao zhengtian",78}};
+    // 或struct STU arr2[]={{"zhangsi",12},{"lisan",34}};
+    
+    qsort(arr1,sizeof(arr1),sizeof(arr1)/sizeof(arr1[0]),compare_age);
+    return 0;
+}
