@@ -574,20 +574,36 @@
 //     return 0;
 // }
 
-int Add(int x,int y)
-{
-    printf("%d",x+y);
-}
+// int Add(int x,int y)
+// {
+//     printf("%d",x+y);
+// }
+// int main()
+// {
+//     int a=0,b=0;
+//     scanf("%d%d",&a,&b);
+    
+//      int (*p)(int,int)=&Add;
+
+//      p(a,b);
+//      Add(a,b);
+//      (*p)(a,b);
+
+
+// }
+
 int main()
 {
-    int a=0,b=0;
-    scanf("%d%d",&a,&b);
-    
-     int (*p)(int,int)=&Add;
-
-     p(a,b);
-     Add(a,b);
-     (*p)(a,b);
-
-
+   FILE*fp=fopen("text.txt","w");
+   if(fp==NULL)
+   {
+    printf("打开文件失败");
+    return-1;
+   }
+   else
+   {
+    printf("打开文件成功");
+    }
+    fclose(fp);
+    return 0;
 }
