@@ -592,18 +592,18 @@
 
 // }
 
-int main()
-{
-   FILE*fp=fopen("text.txt","w");
-   if(fp==NULL)
-   {
-    printf("打开文件失败");
-    return-1;
-   }
-   else
-   {
-    printf("打开文件成功");
-    }
-    fclose(fp);
-    return 0;
-}
+// int main()
+// {
+//    FILE*fp=fopen("text.txt","w");
+//    if(fp==NULL)
+//    {
+//     printf("打开文件失败");
+//     return-1;
+//    }
+//    else
+//    {
+//     printf("打开文件成功");
+//     }
+//     fclose(fp);
+//     return 0;
+// }
