@@ -607,3 +607,43 @@
 //     fclose(fp);
 //     return 0;
 // }
+
+// int main()
+// {
+//    FILE*fp=fopen("text.txt","r+");
+//    if(fp==NULL)
+//    {
+//     return -1;
+//    }
+//   char arr[20];
+//   while(fgets(arr,sizeof(arr),fp)!=NULL)
+//   {
+//     fputs(arr,stdout);
+//   }
+//   rewind(fp);
+//   int ch=0;
+//   ch=fgetc(fp);
+//   long pos=ftell(fp);
+//   printf("%c %d",ch,pos);
+//   fseek(fp,0,SEEK_CUR);
+//   fputc(ch,fp);
+//    fclose(fp);
+//     return 0;
+// }
+
+size_t my_strlen(char*p)
+{
+if(*p!='\0')
+{
+  return 1+my_strlen(p+1);
+}
+else
+return 0;
+}
+ 
+int main()
+{
+   size_t ch=my_strlen("hello my life!");
+   printf("%zu",ch);
+  return 0;
+}
