@@ -641,9 +641,33 @@ else
 return 0;
 }
  
+union Data
+{
+  int i;
+  char c;
+};
+
+int robot_sys(union Data *data)
+{
+ if(data->c==1)
+ {
+  return 1;
+ }
+ else
+ return 0;
+}
+
 int main()
 {
    size_t ch=my_strlen("hello my life!");
-   printf("%zu",ch);
+   printf("%zu\n",ch);
+
+   union Data data;
+   data.i=1;
+   int i=robot_sys(&data);
+   if(i==1)
+   printf("robot is working\n");
+   else
+   printf("robot is not working\n");
   return 0;
 }
